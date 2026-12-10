@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre decisiones</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="inicio">
+
+  <div class="estrellas">✦　·　✧　·　✦　·　✧</div>
+
+  <main class="contenedor portada">
+
+    <img
+      src="imagenes/astronauta.gif"
+      alt="Astronauta animada"
+      class="gif-portada"
+    >
+
+    <p class="etiqueta">SIMULADOR INTERACTIVO</p>
+
+    <h1>Entre <span>decisiones</span></h1>
+
+    <p class="descripcion">
+      Cada decisión cuenta. ¿Estás listo para descubrirlo?
+    </p>
+
+    <a class="boton" href="instrucciones.html">
+      COMENZAR ✦
+    </a>
+
+    <a class="boton secundario" href="historia.html">
+      MODO HISTORIA ✦
+    </a>
+
+    <p class="pequeno">
+      Piensa, decide y descubre las consecuencias.
+    </p>
+
+    <!-- SECCIÓN DE EMOCIONES -->
+
+    <section class="emociones">
+
+      <p class="etiqueta">CONOCE TUS EMOCIONES</p>
+
+      <h2>¿Cómo te sientes hoy?</h2>
+
+      <p class="descripcion">
+        Elige la emoción que mejor representa cómo te sientes.
+      </p>
+
+      <div class="emociones-grid">
+
+        <button class="emocion" data-emocion="felicidad">
+          <img src="imagenes/felicidad.png" alt="Felicidad">
+          <span>Felicidad</span>
+        </button>
+
+        <button class="emocion" data-emocion="tristeza">
+          <img src="imagenes/tristeza.png" alt="Tristeza">
+          <span>Tristeza</span>
+        </button>
+
+        <button class="emocion" data-emocion="enojo">
+          <img src="imagenes/enojo.png" alt="Enojo">
+          <span>Enojo</span>
+        </button>
+
+        <button class="emocion" data-emocion="ansiedad">
+          <img src="imagenes/ansiedad.png" alt="Ansiedad">
+          <span>Ansiedad</span>
+        </button>
+
+        <button class="emocion" data-emocion="cansancio">
+          <img src="imagenes/cansancio.png" alt="Cansancio">
+          <span>Cansancio</span>
+        </button>
+
+        <button class="emocion" data-emocion="emocion">
+          <img src="imagenes/emocion.png" alt="Emoción">
+          <span>Emoción</span>
+        </button>
+
+        <button class="emocion" data-emocion="confusion">
+          <img src="imagenes/confusion.png" alt="Confusión">
+          <span>Confusión</span>
+        </button>
+
+        <button class="emocion" data-emocion="tranquilidad">
+          <img src="imagenes/tranquilidad.png" alt="Tranquilidad">
+          <span>Tranquilidad</span>
+        </button>
+
+      </div>
+
+      <div id="mensajeEmocion" class="panel">
+        <p id="textoEmocion">
+          Selecciona una emoción para descubrir un mensaje.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <audio
+    id="musicaFondo"
+    src="sonidos/musica.mp3"
+    loop
+    autoplay>
+  </audio>
+
+  <button id="botonSilencio" class="boton-silencio">
+    🔊
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
